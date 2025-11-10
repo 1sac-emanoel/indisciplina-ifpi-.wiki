@@ -1,7 +1,17 @@
 # 1. Escopo de Projeto
+Delimitar as caracteristicas do projeto. Descrever do que se trata, deixando claro o contexto abordado.
 
-# 2. Instrução do Problema
+# 2. Problema
+## 2.1 Instrução do Problema
+|   |   |
+|---|---|
+| o problema é | descrever o problema |
+| o que afeta | descrever o que afeta, quem afeta |
+| o impacto do problema | que "prejuízos" causa |
+| um solução | descrever a solução |
+## 2.2 Problemas a serem resolvidos
 
+ 
 # 3. Descrição da Parte Interessada e do Usuário
 
 # 4. Visão Geral do Produto
@@ -18,3 +28,6 @@
 ## 6.2 Restrições de Segurança
 
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+
+
+
