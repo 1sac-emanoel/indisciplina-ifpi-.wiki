@@ -1,11 +1,11 @@
 # 1. Escopo de Projeto
 Delimitar as caracteristicas do projeto. Descrever do que se trata, deixando claro o contexto abordado.
-
+O projeto objetiva transformar o processo manual de ocorrências disciplinares em um processo automático. 
 # 2. Problema
 ## 2.1 Instrução do Problema
 |   |   |
 |---|---|
-| o problema é | descrever o problema |
+| o problema é com as advertências aos alunos | a advertência é dada ao aluno e registrada no sistema, mas não volta assinada pelo pai |
 | o que afeta | descrever o que afeta, quem afeta |
 | o impacto do problema | que "prejuízos" causa |
 | um solução | descrever a solução |
