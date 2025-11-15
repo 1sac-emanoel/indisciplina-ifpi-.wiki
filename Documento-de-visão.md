@@ -6,14 +6,21 @@ Devido ao fluxo de informações que passa por diversas pessoas, muitas advertê
 
 # 2. Problema
 ## 2.1 Instrução do Problema
-|   |   |
-|---|---|
+|   |   |   |
+|---|---|---|
 | Problema | Gerenciamento Disciplinar | Processo manual e falta de organização, dificultando acompanhamento das advertências e suspensões dadas aos alunos. |
 | Afetado(os) | Coordenação | Afeta o desempenho e eficiência da coordenação, atrapalhando a tomada de decisões e aumentando o retrabalho. |
 | Impacto | Consequências Insuficientes | A carência do registro das ocorrências leva a repetição de comportamentos inadequados no âmbito institucional. |
 | Solução | Novo Sistema | Desenvolver um sistema digital que registra, organiza e acompanha advertências e suspensões. |
 
 ## 2.2 Problemas a serem resolvidos
+| Problema | Descrição |
+|---------|-----------|
+| Falta de organização no registro de advertências e suspensões | O processo disciplinar é realizado manualmente, causando perda de informações, inconsistências e dificuldade em acompanhar o histórico dos alunos. |
+| Dificuldade na visualização do histórico disciplinar | A coordenação não consegue acessar rapidamente o histórico de ocorrências de cada aluno, prejudicando decisões e acompanhamentos. |
+| Ausência de padronização no processo disciplinar | As advertências e suspensões são registradas de formas diferentes por cada funcionário, comprometendo a confiabilidade dos dados. |
+| Alto tempo gasto na gestão disciplinar | O processo manual exige grande esforço operacional, reduzindo a eficiência da coordenação. |
+| Risco de falhas humanas | Informações podem ser perdidas, duplicadas ou registradas incorretamente, afetando o processo decisório. |
 
  
 # 3. Descrição da Parte Interessada e do Usuário
