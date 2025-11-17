@@ -1,8 +1,10 @@
 # 1. Escopo de Projeto
+# mudar algumas palavras para termos mais técnicos e mais próximos das que vão ser usadas nos casos de uso
 
-O projeto tem como objetivo desenvolver um sistema automatizado para organizar o processo disciplinar da instituição, substituindo os procedimentos manuais e desorganizados atualmente utilizados no registro de ocorrências, emissão de advertências e controle de suspensões. 
 
-Devido ao fluxo de informações que passa por diversas pessoas, muitas advertências não chegam corretamente à coordenação ou aos responsáveis, além de não haver um controle eficiente da quantidade de notificações recebidas por cada aluno. O sistema proposto permitirá registrar e contabilizar ocorrências, aplicar automaticamente as regras do regimento disciplina -- como determinar suspensões após o número adequado de advertências --, eliminar o uso de papéis, melhorar a comunicação entre os professores, coordenação e responsáveis, e tornar todo o processo mais rápido e confiável.
+O projeto tem como objetivo desenvolver um sistema automatizado para dar suporte ao processo de infração disciplinar da instituição, complementando os procedimentos manuais e atualmente utilizados no registro de ocorrências, emissão de advertências e controle de suspensões. "integração futura".
+
+Devido ao fluxo de informações que passa por diversas pessoas, muitas advertências não chegam corretamente à coordenação ou aos responsáveis, além de não haver um controle eficiente da quantidade de notificações recebidas por cada aluno. O sistema proposto permitirá registrar e contabilizar ocorrências, aplicar automaticamente as regras do regimento disciplina -- como determinar suspensões após o número adequado de advertências --, eliminar o uso de papéis, melhorar a comunicação entre os professores, coordenação e responsáveis, e tornar todo o processo mais rápido e confiável. "o que não pode fazer no sistema"
 
 # 2. Problema
 ## 2.1 Instrução do Problema
@@ -23,6 +25,8 @@ Devido ao fluxo de informações que passa por diversas pessoas, muitas advertê
 | Risco de falhas humanas | Informações podem ser perdidas, duplicadas ou registradas incorretamente, afetando o processo decisório. |
  
 # 3. Descrição da Parte Interessada e do Usuário
+# manter separadas as tabelas de usuário e interessado 
+
 | Interessado | Descrição | Usuário | 
 |---|---|---|
 | Professores | São os responsáveis por dar ocorrência ao aluno e justificá-la.| Registram ocorrências no sistema. |
@@ -44,13 +48,19 @@ O sistema terá como funcionalidades:
 
 # 5. Recursos do Produto(Funcionalidades)
 
-# 6. Restrições 
+# 6. Casos de Uso
+# manter o mesmo sentido dos casos de uso (diagrama) 
 
-## 6.1 Restrição de Design
+## 6.1 Diagrama de Casos de Uso
 
-## 6.2 Restrições de Segurança
+## 6.2 Fluxo de Casos de Uso
 
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+# 7. Restrições
 
+## 7.1 Restrições de Design
+
+## 7.2 Restrições de Segurança
+
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 
 
