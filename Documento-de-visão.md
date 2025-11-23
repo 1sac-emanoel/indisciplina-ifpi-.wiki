@@ -1,92 +1,111 @@
-# 1. Escopo de Projeto
-O projeto tem como objetivo desenvolver um **sistema informatizado para gerenciamento disciplinar**, destinado a apoiar e automatizar o fluxo de registro, tratamento e acompanhamento de infrações estudantis na instituição. O sistema atuará como complemento aos procedimentos atualmente realizados de forma manual, oferecendo suporte à **emissão e controle de advertências**, **registro estruturado de ocorrências** e **gestão de suspensões**, além de permitir **integração futura** com outros módulos institucionais.
+# 1. Escopo do Projeto
 
-Atualmente, devido ao fluxo de informações distribuído entre diversos agentes, muitas advertências não são encaminhadas corretamente à coordenação ou aos responsáveis, e não há um acompanhamento preciso da quantidade de notificações associadas a cada aluno. O sistema proposto fornecerá mecanismos automatizados para **registrar e contabilizar ocorrências**, aplicar regras previstas no **regulamento disciplinar**, padronizar registros, eliminar o uso de documentos físicos e melhorar a comunicação entre professores, coordenação e responsáveis. O sistema também impedirá a execução de ações que não estejam previstas no procedimento disciplinar formal, garantindo conformidade com o fluxo regulamentado.
+O projeto tem como objetivo desenvolver um sistema informatizado para gerenciar o processo disciplinar da instituição, substituindo os registros manuais e centralizando informações sobre ocorrências, advertências e suspensões. 
 
----
+O sistema permitirá registrar todos os tipos de medidas disciplinares previstas institucionalmente — incluindo advertências orais, que atualmente não são documentadas — e possibilitará o acompanhamento da situação disciplinar de cada aluno de forma clara e acessível aos setores autorizados.
+
+Além disso, o sistema incluirá mecanismos de comunicação automática e transparente entre coordenação, professores, pedagogia, responsáveis e demais setores envolvidos, garantindo que medidas vigentes sejam visualizadas de forma rápida. As notificações ocorrerão preferencialmente via WhatsApp, devido à baixa efetividade do uso de e-mail e ligações, conforme relatado pela direção.
+
+O escopo também contempla funcionalidades de acompanhamento da reincidência, exibição de medidas disciplinares ativas, geração de relatórios e padronização do fluxo disciplinar.
+
 
 # 2. Problema
 
 ## 2.1 Instrução do Problema
-|   |   |   |
-|---|---|---|
-| **Problema** | Gerenciamento Disciplinar | Processo manual e falta de organização, dificultando o acompanhamento de advertências, ocorrências e suspensões. |
-| **Afetado(os)** | Coordenação | Impacta diretamente a eficiência da coordenação, prejudicando tomadas de decisão e aumentando retrabalho. |
-| **Impacto** | Consequências Insuficientes | A ausência de registros confiáveis favorece a repetição de comportamentos inadequados no ambiente escolar. |
-| **Solução** | Sistema de Gerenciamento Disciplinar | Desenvolver um sistema digital que registre, organize e acompanhe advertências e suspensões de forma padronizada. |
+| Campo | Parte Interessada | Descrição |
+|-------|-------------------|-----------|
+| Problema | Coordenação | Processo disciplinar manual e fragmentado, dificultando registro, organização e acompanhamento de advertências e suspensões. |
+| Afetado | Coordenação e Setores Institucionais | A falta de transparência impede que setores relevantes (pedagogia, secretaria, direção) acompanhem medidas vigentes. |
+| Impacto | Instituição e Alunos | Ausência de controle e histórico confiável prejudica tomada de decisões e acompanhamento da indisciplina. |
+| Solução | Sistema de Gerenciamento Disciplinar | Registro digital, comunicação automática, acesso controlado e acompanhamento contínuo da situação disciplinar. |
 
 ## 2.2 Problemas a serem resolvidos
 | Problema | Descrição |
 |---------|-----------|
-| Falta de organização no registro disciplinar | O processo manual provoca perda de informações, inconsistências e dificuldade de visualizar o histórico de cada aluno. |
-| Lista de Indisciplinas | Dificuldade de visualizar alunos com medidas disciplinares vigentes. Alguns alunos podem ter advertências, suspensões, etc. |
-| Dificuldade de acesso ao histórico | A coordenação não consegue consultar rapidamente o histórico completo de ocorrências, prejudicando decisões e acompanhamentos. |
-| Ausência de padronização | Cada funcionário registra advertências de forma diferente, comprometendo a precisão e confiabilidade dos dados. |
-| Alto tempo gasto no processo | O fluxo manual demanda esforço operacional significativo e reduz a eficiência administrativa. |
-| Risco de erro humano | Informações podem ser perdidas, duplicadas ou registradas incorretamente, prejudicando o processo disciplinar. |
-
----
+| Falta de organização no registro disciplinar | O processo manual causa perda de informações e inconsistências. |
+| Dificuldade de visualizar medidas disciplinares vigentes | A coordenação não consegue identificar rapidamente alunos com advertências ou suspensões ativas. |
+| Falta de transparência entre setores | Pedagogia, secretaria e direção carecem de acesso adequado às informações disciplinares. |
+| Ausência de registro de advertências orais | Advertências verbais, previstas no Art. 138, não são documentadas atualmente, prejudicando o histórico do aluno. |
+| Comunicação ineficaz com responsáveis | Contato por e-mail e telefone é inviável; responsáveis deixam de ser informados. |
+| Risco de falhas humanas | Dados podem ser perdidos, omitidos ou duplicados devido à informalidade do processo. |
+| Acompanhamento insuficiente da reincidência | Não há monitoramento adequado da repetição de condutas inadequadas. |
 
 # 3. Descrição da Parte Interessada e do Usuário
 
 ## 3.1 Partes Interessadas
 | Interessado | Descrição |
 |-------------|-----------|
-| Professores | Responsáveis por registrar ocorrências e justificar cada evento disciplinar. |
-| Coordenação | Responsável por supervisionar, validar e monitorar as ocorrências registradas, além de aplicar penalidades. |
-| Alunos | Sujeitos às ocorrências, advertências e suspensões conforme o regulamento. |
-| Responsáveis | Recebem notificações e acompanham o histórico disciplinar do aluno. |
+| Professores | Registram ocorrências e relatam incidentes. |
+| Coordenação | Supervisiona o processo disciplinar, valida registros e aplica penalidades. |
+| Direção | Consulta informações para tomada de decisões em casos mais graves. |
+| Alunos | Sujeitos às ocorrências e penalidades. |
+| Responsáveis | Devem ser notificados e acompanhar a situação disciplinar do aluno. |
 
-## 3.2 Usuários
+## 3.2 Usuários do Sistema
 | Usuário | Descrição |
 |---------|-----------|
 | Professor | Registra ocorrências e acompanha seus envios. |
-| Coordenação | Gerencia ocorrências, consulta histórico completo e aplica penalidades conforme regras automatizadas. |
-| Aluno | Recebe notificações referentes às ocorrências e penalidades aplicadas. |
-| Responsável | Consulta notificações e o histórico disciplinar do aluno. |
-
----
+| Coordenação | Gerencia registros, consulta histórico e aplica penalidades. |
+| Direção | Consulta histórico e medidas vigentes. |
+| Responsável | Recebe notificações via WhatsApp e verifica histórico. |
+| Aluno | Recebe notificações de advertências e suspensões. |
 
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
-O sistema web de gerenciamento disciplinar atua como uma solução integrada ao fluxo institucional, substituindo registros manuais por um ambiente digital padronizado. Ele centraliza informações, padroniza procedimentos disciplinares e organiza todo o ciclo de registro, análise e aplicação de penalidades.
+O sistema se integrará ao fluxo disciplinar da instituição, eliminando o uso de documentos físicos e planilhas não padronizadas. Ele centralizará informações, padronizará registros e oferecerá acesso adequado aos profissionais autorizados.
+
+O sistema dará suporte ao acompanhamento contínuo do comportamento do aluno, permitindo identificar rapidamente medidas ativas e reincidências.
 
 ## 4.2 Resumo dos Recursos
-O sistema disponibilizará:
-* Registro estruturado de advertências e ocorrências  
-* Consulta ao histórico disciplinar do aluno  
-* Geração de relatórios institucionais  
-* Notificação automática aos responsáveis  
-* Gerenciamento baseado em perfis de acesso (coordenação e professores)
-
----
+- Registro estruturado de advertências orais e escritas
+- Registro de suspensões
+- Painel com medidas disciplinares vigentes
+- Histórico completo do aluno
+- Acompanhamento da reincidência
+- Notificações automáticas via WhatsApp
+- Perfis de acesso (professores, coordenação, direção)
+- Geração de relatórios
+- Registro de evidências e justificativas
+- Padronização dos formulários disciplinares
 
 # 5. Recursos do Produto (Funcionalidades)
-
----
+- Registrar advertência oral  
+- Registrar advertência escrita  
+- Registrar suspensão  
+- Consultar histórico do aluno  
+- Listar medidas disciplinares ativas  
+- Enviar notificações automáticas via WhatsApp  
+- Notificar responsáveis, professores e alunos  
+- Gerar relatórios por aluno, turma ou tipo de ocorrência  
+- Controlar permissões de acesso  
+- Registrar justificativas e evidências do incidente  
 
 # 6. Casos de Uso
-
 ## 6.1 Diagrama de Casos de Uso
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/63557a0f-2648-448e-9f54-049f116ed18d)
 
 ## 6.2 Fluxo de Casos de Uso
-
----
+- Registrar Advertência Oral
+- Registrar Advertência Escrita
+- Registrar Suspensão
+- Visualizar Medidas Vigentes
+- Notificar Responsáveis via WhatsApp
+- Consultar Histórico Disciplinar
+- Gerar Relatório de Reincidência
 
 # 7. Restrições
 
 ## 7.1 Restrições de Design
-- Interface responsiva  
-- Arquitetura baseada em aplicação web  
-- Padronização dos fluxos disciplinares  
+- Interface deve ser responsiva.
+- Fluxo disciplinar deve seguir o Art. 138 e documentos institucionais.
+- Uso de ambiente web.
 
 ## 7.2 Restrições de Segurança
-- Controle de acesso por perfis  
-- Registros imutáveis de ocorrências  
-- Logs de auditoria  
+- Controle de acesso por nível de permissão.
+- Histórico imutável.
+- Registro de Ações do Sistema.
 
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
-- Adoção das ferramentas definidas pela instituição  
-- Conformidade com padrões documentais de engenharia de software  
-- Aderência aos processos da disciplina de APS  
+- Aderência às práticas definidas na disciplina de APS.
+- Uso das ferramentas e regras documentais determinadas pelo professor.
