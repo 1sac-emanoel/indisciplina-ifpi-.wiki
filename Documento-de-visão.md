@@ -85,14 +85,63 @@ O sistema dará suporte ao acompanhamento contínuo do comportamento do aluno, p
 ## 6.1 Diagrama de Casos de Uso
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/63557a0f-2648-448e-9f54-049f116ed18d)
 
-## 6.2 Fluxo de Casos de Uso
-- Registrar Advertência Oral
-- Registrar Advertência Escrita
-- Registrar Suspensão
-- Visualizar Medidas Vigentes
-- Notificar Responsáveis via WhatsApp
-- Consultar Histórico Disciplinar
-- Gerar Relatório de Reincidência
+# 6.2 Fluxos de Caso de Uso
+
+## **Professor**
+
+O professor acessa o sistema.  
+Seleciona uma das opções:
+
+### **Registrar advertência oral**
+- O sistema solicita: aluno, descrição e data.
+- O professor preenche as informações.
+- O sistema valida os dados.
+- O sistema registra a advertência oral.
+- O sistema disponibiliza a advertência para consulta pela coordenação.
+
+### **Registrar advertência escrita**
+- O sistema solicita: aluno, descrição, data e anexo (se aplicável).
+- O professor preenche as informações.
+- O sistema valida os dados.
+- O sistema registra a advertência escrita.
+- O sistema aciona o caso de uso **Notificar responsáveis**.
+- O responsável é notificado automaticamente.
+
+Após o registro de qualquer advertência:  
+- O professor pode acessar **Visualizar medidas vigentes**.
+- O sistema exibe todas as medidas atuais relacionadas ao aluno.
+
+## **Responsável**
+
+- O responsável recebe uma notificação automática.
+- O responsável acessa o sistema.
+- Seleciona **Visualizar medidas vigentes**.
+- O sistema apresenta as advertências e medidas registradas.
+- O responsável pode selecionar **Consultar histórico**.
+- O sistema lista todas as ocorrências e medidas anteriores do aluno.
+
+## **Aluno**
+
+- O aluno acessa o sistema.
+- Seleciona **Visualizar medidas vigentes**.
+- O sistema exibe as advertências e medidas atuais aplicadas ao aluno.
+- O aluno pode consultar detalhes, conforme disponibilizado pela instituição.
+
+## **Coordenação**
+
+A coordenação acessa o sistema e tem acesso às funcionalidades:
+
+### **Visualizar medidas vigentes**
+- O sistema exibe todas as medidas aplicadas aos alunos.
+
+### **Notificar responsáveis**
+- A coordenação pode enviar uma notificação.
+- O sistema solicita: aluno e tipo de notificação.
+- O sistema envia a notificação ao responsável.
+
+### **Consultar histórico**
+- A coordenação seleciona um aluno.
+- O sistema exibe o histórico completo de advertências e
 
 # 7. Restrições
 
