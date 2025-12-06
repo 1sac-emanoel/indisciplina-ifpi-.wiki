@@ -140,8 +140,6 @@ Após o registro de qualquer ocorrência:
 - Adicionar as informações da ocorrência dos professores.
 - O sistema valida os dados.
 - O sistema registra a advertência escrita.
-- O sistema aciona o caso de uso **Notificar responsáveis** e **Notificar aluno**.
-- O responsável e o aluno são notificados automaticamente.
 
 ## **Coordenação**
 
@@ -150,7 +148,7 @@ A coordenação acessa o sistema e tem acesso às funcionalidades:
 ### **Visualizar medidas vigentes**
 - O sistema exibe todas as medidas aplicadas aos alunos.
 
-### **Notificar responsáveis**
+### **Notificar responsáveis** e **Aluno**
 - A coordenação recebe as penalidades da Diretoria de Ensino
 - A coordenação pode enviar uma notificação.
 - O sistema solicita: aluno e tipo de notificação.
