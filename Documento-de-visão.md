@@ -2,7 +2,7 @@
 
 O projeto tem como objetivo desenvolver um sistema informatizado para gerenciar o processo disciplinar da instituição, substituindo os registros manuais e centralizando informações sobre ocorrências, advertências e suspensões. 
 
-O sistema permitirá registrar todos os tipos de medidas disciplinares previstas institucionalmente — incluindo advertências orais, que atualmente não são documentadas — e possibilitará o acompanhamento da situação disciplinar de cada aluno de forma clara e acessível aos setores autorizados.
+O sistema permitirá registrar todos os tipos de medidas disciplinares previstas institucionalmente — incluindo ocorrências e advertências orais, que atualmente não são documentadas — e possibilitará o acompanhamento da situação disciplinar de cada aluno de forma clara e acessível aos setores autorizados.
 
 Além disso, o sistema incluirá mecanismos de comunicação automática e transparente entre coordenação, professores, pedagogia, responsáveis e demais setores envolvidos, garantindo que medidas vigentes sejam visualizadas de forma rápida. As notificações ocorrerão preferencialmente via WhatsApp, devido à baixa efetividade do uso de e-mail e ligações, conforme relatado pela direção.
 
@@ -36,8 +36,8 @@ O escopo também contempla funcionalidades de acompanhamento da reincidência, e
 | Interessado | Descrição |
 |-------------|-----------|
 | Professores | Registram ocorrências e relatam incidentes. |
-| Coordenação | Supervisiona o processo disciplinar, valida registros e aplica penalidades. |
-| Direção | Consulta informações para tomada de decisões em casos mais graves. |
+| Coordenação | Supervisiona o processo disciplinar. |
+| Direção | Consulta informações para tomada de decisões, valida registros e aplica penalidades. |
 | Alunos | Sujeitos às ocorrências e penalidades. |
 | Responsáveis | Devem ser notificados e acompanhar a situação disciplinar do aluno. |
 
@@ -83,7 +83,7 @@ O sistema dará suporte ao acompanhamento contínuo do comportamento do aluno, p
 
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
-![Diagrama sin título drawio](https://github.com/user-attachments/assets/63557a0f-2648-448e-9f54-049f116ed18d)
+<img width="772" height="721" alt="diagrama uso" src="https://github.com/user-attachments/assets/fb920e06-de9b-4774-b12e-7b8bb275aad4" />
 
 # 6.2 Fluxos de Caso de Uso
 
@@ -92,22 +92,14 @@ O sistema dará suporte ao acompanhamento contínuo do comportamento do aluno, p
 O professor acessa o sistema.  
 Seleciona uma das opções:
 
-### **Registrar advertência oral**
+### **Registrar Ocorrências**
 - O sistema solicita: aluno, descrição e data.
 - O professor preenche as informações.
 - O sistema valida os dados.
-- O sistema registra a advertência oral.
-- O sistema disponibiliza a advertência para consulta pela coordenação.
+- O sistema registra a ocorrência.
+- O sistema disponibiliza a ocorrência para consulta pela Direção de Ensino.
 
-### **Registrar advertência escrita**
-- O sistema solicita: aluno, descrição, data e anexo (se aplicável).
-- O professor preenche as informações.
-- O sistema valida os dados.
-- O sistema registra a advertência escrita.
-- O sistema aciona o caso de uso **Notificar responsáveis**.
-- O responsável é notificado automaticamente.
-
-Após o registro de qualquer advertência:  
+Após o registro de qualquer ocorrência:  
 - O professor pode acessar **Visualizar medidas vigentes**.
 - O sistema exibe todas as medidas atuais relacionadas ao aluno.
 
@@ -127,6 +119,30 @@ Após o registro de qualquer advertência:
 - O sistema exibe as advertências e medidas atuais aplicadas ao aluno.
 - O aluno pode consultar detalhes, conforme disponibilizado pela instituição.
 
+## **Diretoria de Ensino**
+
+- Acessar o sistema.
+- Receber ocorrências dos professores.
+- Aplica penalidades como advertência (oral ou escrita), suspensão.
+- Encaminhar infrações graves para Direção-Geral.
+- Fazer relatórios sobre as infrações do aluno.
+- Verificar histórico.
+
+### **Registrar advertência oral**
+- O sistema solicita: aluno, descrição e data.
+- Adicionar as informações da ocorrência dos professores.
+- O sistema valida os dados.
+- O sistema registra a advertência oral.
+- O sistema disponibiliza a advertência para consulta pela coordenação.
+
+### **Registrar advertência escrita**
+- O sistema solicita: aluno, descrição e data.
+- Adicionar as informações da ocorrência dos professores.
+- O sistema valida os dados.
+- O sistema registra a advertência escrita.
+- O sistema aciona o caso de uso **Notificar responsáveis** e **Notificar aluno**.
+- O responsável e o aluno são notificados automaticamente.
+
 ## **Coordenação**
 
 A coordenação acessa o sistema e tem acesso às funcionalidades:
@@ -135,13 +151,15 @@ A coordenação acessa o sistema e tem acesso às funcionalidades:
 - O sistema exibe todas as medidas aplicadas aos alunos.
 
 ### **Notificar responsáveis**
+- A coordenação recebe as penalidades da Diretoria de Ensino
 - A coordenação pode enviar uma notificação.
 - O sistema solicita: aluno e tipo de notificação.
 - O sistema envia a notificação ao responsável.
 
 ### **Consultar histórico**
 - A coordenação seleciona um aluno.
-- O sistema exibe o histórico completo de advertências e
+- O sistema exibe o histórico completo de advertências
+
 
 # 7. Restrições
 
