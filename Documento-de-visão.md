@@ -148,12 +148,6 @@ A coordenação acessa o sistema e tem acesso às funcionalidades:
 ### **Visualizar medidas vigentes**
 - O sistema exibe todas as medidas aplicadas aos alunos.
 
-### **Notificar responsáveis** e **Aluno**
-- A coordenação recebe as penalidades da Diretoria de Ensino
-- A coordenação pode enviar uma notificação.
-- O sistema solicita: aluno e tipo de notificação.
-- O sistema envia a notificação ao responsável.
-
 ### **Consultar histórico**
 - A coordenação seleciona um aluno.
 - O sistema exibe o histórico completo de advertências
