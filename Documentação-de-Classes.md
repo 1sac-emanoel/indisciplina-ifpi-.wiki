@@ -13,7 +13,14 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 | :---: | :---: | :---: |
 | Pessoa | Superclasse abstrata que representa qualquer pessoa que interage com o sistema. | Nome,email,telefone,cpf |
 | Aluno | Subclasse de Pessoa. Representa o estudante que cometeu a infração. | matricula, turma |
-
+| Responsável | Subclasse de Pessoa. Representa o responsável pelo estudante que cometeu a infração. | nome, telefone | 
+| Servidor | Superclasse abstrata que representa alguns servidores. | nome,email,telefone,matricula,cargo |
+| Diretoria de Ensino | Subclasse que representa a Diretoria de Ensino, responsável por decisões administrativas e validação de medidas. | matricula, cargo |
+| Coordenação | Subclasse de Servidor, responsável por supervisionar atividades pedagógicas. | matricula,cargo |
+| Professor | Subclasse de Servidor que atua no processo de registrar medidas relacionadas aos alunos. | matricula, cargo |
+| Infração | Classe abstrata que representa a infração cometida pelo aluno. | id,data,descrição |
+| Relatório | Classe abstrata que representa o relatório produzido pela Diretoria de Ensino com as informações sobre as infrações do aluno. | id, tipo, descrição, data |
+| Sistema | Classe abstrata que representa as ações do sistema. | --- |
 
 # 4. Dicionário de Dados 
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio. 
